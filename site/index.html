@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Nginx Static Site Here</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Deployed with Nginx + rsync by Zaid</h1>
+    <p class="subtitle">A static site served by Nginx, deployed over SSH using rsync.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>About This Project</h2>
+      <p>
+        This page is a simple static website built with HTML and CSS. It lives on a
+        remote Linux server, is served by <strong>Nginx</strong>, and is deployed
+        from a local machine using <strong>rsync</strong> over SSH.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>How It Works</h2>
+      <ol>
+        <li>Build the site locally (HTML, CSS, images).</li>
+        <li>Run <code>./deploy.sh</code> — rsync copies changed files to the server.</li>
+        <li>Nginx serves the files at the server's IP address.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>Tech Used</h2>
+      <ul>
+        <li>Nginx (web server)</li>
+        <li>rsync (file synchronization)</li>
+        <li>SSH (secure connection)</li>
+        <li>HTML &amp; CSS (the site)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built as part of my DevOps learning journey · roadmap.sh</p>
+  </footer>
+</body>
+</html>
